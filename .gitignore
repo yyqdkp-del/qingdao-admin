@@ -1,0 +1,9 @@
+node_modules/
+client/build/
+server/data.db
+server/data.db-shm
+server/data.db-wal
+server/backups/
+server/uploads/
+.env
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "name": "qingdao-taoism-admin-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client start\"",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
